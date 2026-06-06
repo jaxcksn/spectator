@@ -1,3 +1,6 @@
+>[!IMPORTANT]
+> @ngneat/spectator disappeared on June 5th, 2026. In an effort to preserve the source code, I've uploaded a fork of the library that was at the most recent commit before that repo disappeared. Depending on if the original repo comes back, I will look into potentially maintaining security updates for this package.
+
 <p align="center">
  <img width="100%" height="100%" src="https://raw.githubusercontent.com/ngneat/spectator/master/image.svg?sanitize=true">
 </p>
